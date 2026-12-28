@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
-let initData = require("C:/AirBnb project/init/init.js")
-let Listing = require("C:/AirBnb project/models/listings.js");
+let initData = require("./init.js");
+let Listing = require("../models/listings.js");
 const dburl = "mongodb://127.0.0.1:27017/AirbnbDb" ; 
 
 async function main(){ 

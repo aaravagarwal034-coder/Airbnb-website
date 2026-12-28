@@ -1,10 +1,10 @@
 const express = require("express");
 const router = express.Router({mergeParams : true});
 
-let Listing = require("C:/AirBnb project/models/listings.js");
+let Listing = require("../models/listings.js");
 let wrapAsync = require("../utils/wrapAsync.js");
 let expressError = require("../utils/expressError.js");
-let Review = require("C:/AirBnb project/models/Review.js");
+let Review = require("../models/Review.js");
 
 const {validationReview,isLoggedIn,isReviewAuthor}  = require('../middleware.js');
 

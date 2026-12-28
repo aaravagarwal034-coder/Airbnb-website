@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 
 
-let Listing = require("C:/AirBnb project/models/listings.js");
+let Listing = require("../models/listings.js");
 let wrapAsync = require("../utils/wrapAsync.js");
 let expressError = require("../utils/expressError.js");
 let {listingSchema ,reviewSchema} = require("../Schema.js");
